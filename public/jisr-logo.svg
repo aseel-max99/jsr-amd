@@ -1,0 +1,20 @@
+<svg width="180" height="82" viewBox="0 0 180 82" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="goldShine" x1="35" y1="4" x2="145" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4AA8F5"/>
+      <stop offset="0.5" stop-color="#4AA8F5"/>
+      <stop offset="1" stop-color="#4AA8F5"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="86" y="3" width="8" height="36" rx="1.5" fill="url(#goldShine)"/>
+  <path d="M90 13C79 29 62 39 39 44" stroke="url(#goldShine)" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M90 13C101 29 118 39 141 44" stroke="url(#goldShine)" stroke-width="2.6" stroke-linecap="round"/>
+
+  <path d="M75 29V36" stroke="url(#goldShine)" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M70 32V38" stroke="url(#goldShine)" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M105 29V36" stroke="url(#goldShine)" stroke-width="1.2" stroke-linecap="round"/>
+  <path d="M110 32V38" stroke="url(#goldShine)" stroke-width="1.2" stroke-linecap="round"/>
+
+  <text x="90" y="73" fill="url(#goldShine)" font-family="Mudir MT, Simplified Arabic, Arial, sans-serif" font-size="34" font-weight="400" text-anchor="middle" textLength="78" lengthAdjust="spacingAndGlyphs" direction="rtl">جسر</text>
+</svg>
